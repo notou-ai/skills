@@ -1,0 +1,74 @@
+[
+  {
+    "query": "Add Notou AI tracking to my Next.js app",
+    "should_trigger": true
+  },
+  {
+    "query": "Set up AI crawler tracking in my Express server",
+    "should_trigger": true
+  },
+  {
+    "query": "Check that our Notou AI install works",
+    "should_trigger": true
+  },
+  {
+    "query": "Install @notou.ai/sdk in our Nuxt site",
+    "should_trigger": true
+  },
+  {
+    "query": "Add GPTBot tracking to my Next.js middleware",
+    "should_trigger": true
+  },
+  {
+    "query": "Where do I put the vha_sk key?",
+    "should_trigger": true
+  },
+  {
+    "query": "Add the Notou AI script to our WordPress theme",
+    "should_trigger": true
+  },
+  {
+    "query": "Our Notou AI dashboard shows no pageviews, check the install",
+    "should_trigger": true
+  },
+  {
+    "query": "Set up Notou AI in a SvelteKit project",
+    "should_trigger": true
+  },
+  {
+    "query": "Rotate our Notou AI ingest key",
+    "should_trigger": true
+  },
+  {
+    "query": "Which AI bots crawl our site?",
+    "should_trigger": false
+  },
+  {
+    "query": "Write a script that pulls our Notou AI data nightly",
+    "should_trigger": false
+  },
+  {
+    "query": "Install Google Tag Manager",
+    "should_trigger": false
+  },
+  {
+    "query": "Add Plausible analytics",
+    "should_trigger": false
+  },
+  {
+    "query": "How much AI traffic did we get?",
+    "should_trigger": false
+  },
+  {
+    "query": "Set up Sentry in Next.js",
+    "should_trigger": false
+  },
+  {
+    "query": "Connect the Notou AI MCP server",
+    "should_trigger": false
+  },
+  {
+    "query": "Deploy my app to Vercel",
+    "should_trigger": false
+  }
+]

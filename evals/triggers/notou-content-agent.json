@@ -1,0 +1,74 @@
+[
+  {
+    "query": "Write an article for the content gap Notou AI found",
+    "should_trigger": true
+  },
+  {
+    "query": "Start a Content Agent draft for the opportunity about pricing",
+    "should_trigger": true
+  },
+  {
+    "query": "Turn this content opportunity into a brief",
+    "should_trigger": true
+  },
+  {
+    "query": "Check the Content Agent draft for claims and sources",
+    "should_trigger": true
+  },
+  {
+    "query": "Request approval for the article draft",
+    "should_trigger": true
+  },
+  {
+    "query": "How much will a Content Agent draft cost in credits?",
+    "should_trigger": true
+  },
+  {
+    "query": "What content opportunities do we have?",
+    "should_trigger": true
+  },
+  {
+    "query": "Create a brief from the research collection",
+    "should_trigger": true
+  },
+  {
+    "query": "Show the status of my Content Agent job",
+    "should_trigger": true
+  },
+  {
+    "query": "Is the article ready for a person to approve?",
+    "should_trigger": true
+  },
+  {
+    "query": "Publish the article to our WordPress site",
+    "should_trigger": false
+  },
+  {
+    "query": "Write a tweet about our launch",
+    "should_trigger": false
+  },
+  {
+    "query": "Edit my README",
+    "should_trigger": false
+  },
+  {
+    "query": "Which domains do AI answers cite?",
+    "should_trigger": false
+  },
+  {
+    "query": "Start content work from this action",
+    "should_trigger": false
+  },
+  {
+    "query": "How visible are we in AI answers?",
+    "should_trigger": false
+  },
+  {
+    "query": "Proofread this email",
+    "should_trigger": false
+  },
+  {
+    "query": "Make a report PDF",
+    "should_trigger": false
+  }
+]

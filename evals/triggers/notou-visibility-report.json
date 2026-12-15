@@ -1,0 +1,74 @@
+[
+  {
+    "query": "How visible is my brand in ChatGPT answers this month?",
+    "should_trigger": true
+  },
+  {
+    "query": "What is our share of voice against competitors in AI answers?",
+    "should_trigger": true
+  },
+  {
+    "query": "Which competitor gets mentioned most in Perplexity for our prompts?",
+    "should_trigger": true
+  },
+  {
+    "query": "Show me the Notou AI visibility overview for last 30 days",
+    "should_trigger": true
+  },
+  {
+    "query": "Which domains do AI answers cite for our tracked prompts?",
+    "should_trigger": true
+  },
+  {
+    "query": "Did our mention rate go up or down this week?",
+    "should_trigger": true
+  },
+  {
+    "query": "Give me a visibility scorecard from Notou AI",
+    "should_trigger": true
+  },
+  {
+    "query": "Which prompts lost us mentions recently?",
+    "should_trigger": true
+  },
+  {
+    "query": "Compare our rank in AI answers by engine",
+    "should_trigger": true
+  },
+  {
+    "query": "Explain the prompt by engine grid",
+    "should_trigger": true
+  },
+  {
+    "query": "Add five new prompts to track",
+    "should_trigger": false
+  },
+  {
+    "query": "Build a PDF report for my boss",
+    "should_trigger": false
+  },
+  {
+    "query": "Which pages do AI crawlers fetch the most?",
+    "should_trigger": false
+  },
+  {
+    "query": "Write an article for the gap on pricing",
+    "should_trigger": false
+  },
+  {
+    "query": "How many people visited our site from ChatGPT?",
+    "should_trigger": false
+  },
+  {
+    "query": "Check Google rankings for our keyword",
+    "should_trigger": false
+  },
+  {
+    "query": "Who should we reach out to for backlinks?",
+    "should_trigger": false
+  },
+  {
+    "query": "Install the Notou AI tracking script",
+    "should_trigger": false
+  }
+]

@@ -1,0 +1,74 @@
+[
+  {
+    "query": "Create a monthly Notou AI report for leadership",
+    "should_trigger": true
+  },
+  {
+    "query": "Download the PDF of our Notou AI report",
+    "should_trigger": true
+  },
+  {
+    "query": "Make a share link for the visibility report",
+    "should_trigger": true
+  },
+  {
+    "query": "Schedule the competitor review report weekly",
+    "should_trigger": true
+  },
+  {
+    "query": "List my Notou AI reports",
+    "should_trigger": true
+  },
+  {
+    "query": "Revoke the share link of last month's report",
+    "should_trigger": true
+  },
+  {
+    "query": "Write a one-page summary of our AI visibility for the CEO",
+    "should_trigger": true
+  },
+  {
+    "query": "Update the name of the site audit report",
+    "should_trigger": true
+  },
+  {
+    "query": "Make a content results report for Q4",
+    "should_trigger": true
+  },
+  {
+    "query": "Send the report by email every month",
+    "should_trigger": true
+  },
+  {
+    "query": "Explain why our mention rate dropped",
+    "should_trigger": false
+  },
+  {
+    "query": "Track more prompts",
+    "should_trigger": false
+  },
+  {
+    "query": "Build a dashboard in Looker",
+    "should_trigger": false
+  },
+  {
+    "query": "Export site audit issues to CSV",
+    "should_trigger": false
+  },
+  {
+    "query": "What is share of voice?",
+    "should_trigger": false
+  },
+  {
+    "query": "Run a site audit",
+    "should_trigger": false
+  },
+  {
+    "query": "Add a goal for signups",
+    "should_trigger": false
+  },
+  {
+    "query": "Generate a sales report from Stripe",
+    "should_trigger": false
+  }
+]

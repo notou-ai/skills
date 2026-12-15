@@ -1,0 +1,6 @@
+# Add to ~/.codex/config.toml (or .codex/config.toml in a trusted project).
+# Codex reads the key from the NOTOU_API_KEY environment variable and sends
+# it as "Authorization: Bearer <key>".
+[mcp_servers.notou]
+url = "https://notou.ai/v1/mcp/<workspace-slug>"
+bearer_token_env_var = "NOTOU_API_KEY"

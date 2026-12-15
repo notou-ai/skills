@@ -1,0 +1,74 @@
+[
+  {
+    "query": "How much traffic do we get from ChatGPT referrals?",
+    "should_trigger": true
+  },
+  {
+    "query": "Which AI bots crawl our site?",
+    "should_trigger": true
+  },
+  {
+    "query": "Which pages are crawled by AI but never cited?",
+    "should_trigger": true
+  },
+  {
+    "query": "Run a site audit on our website",
+    "should_trigger": true
+  },
+  {
+    "query": "Show human traffic for the last 30 days in Notou AI",
+    "should_trigger": true
+  },
+  {
+    "query": "Why does GPTBot get 403 errors on our site?",
+    "should_trigger": true
+  },
+  {
+    "query": "Create a goal for demo requests",
+    "should_trigger": true
+  },
+  {
+    "query": "How many visitors converted in the signup funnel?",
+    "should_trigger": true
+  },
+  {
+    "query": "Show the Site SEO analysis for our domain",
+    "should_trigger": true
+  },
+  {
+    "query": "Compare bot and human traffic per page",
+    "should_trigger": true
+  },
+  {
+    "query": "Add GPTBot tracking to my Next.js middleware",
+    "should_trigger": false
+  },
+  {
+    "query": "How visible are we in Perplexity answers?",
+    "should_trigger": false
+  },
+  {
+    "query": "Install the Notou AI script",
+    "should_trigger": false
+  },
+  {
+    "query": "Make a PDF report",
+    "should_trigger": false
+  },
+  {
+    "query": "Track a new prompt",
+    "should_trigger": false
+  },
+  {
+    "query": "Configure Google Analytics 4",
+    "should_trigger": false
+  },
+  {
+    "query": "Block AI crawlers in robots.txt for me",
+    "should_trigger": false
+  },
+  {
+    "query": "Which sites cite us in AI answers?",
+    "should_trigger": false
+  }
+]

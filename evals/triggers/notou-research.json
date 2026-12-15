@@ -1,0 +1,74 @@
+[
+  {
+    "query": "How does ChatGPT answer 'best project management tools' right now?",
+    "should_trigger": true
+  },
+  {
+    "query": "Find related Google searches for 'AI visibility'",
+    "should_trigger": true
+  },
+  {
+    "query": "What questions do people also ask about CRM software?",
+    "should_trigger": true
+  },
+  {
+    "query": "Show Google Trends for 'generative engine optimization'",
+    "should_trigger": true
+  },
+  {
+    "query": "Track the Google search 'notou ai' in Brazil",
+    "should_trigger": true
+  },
+  {
+    "query": "Where do competitors rank above us on Google?",
+    "should_trigger": true
+  },
+  {
+    "query": "Show our Search Console top queries",
+    "should_trigger": true
+  },
+  {
+    "query": "How much organic traffic did GA4 import last month?",
+    "should_trigger": true
+  },
+  {
+    "query": "Save these searches to our research list",
+    "should_trigger": true
+  },
+  {
+    "query": "Look up keyword gaps against competitors",
+    "should_trigger": true
+  },
+  {
+    "query": "Track this prompt daily in AI engines",
+    "should_trigger": false
+  },
+  {
+    "query": "Which AI bots crawl us?",
+    "should_trigger": false
+  },
+  {
+    "query": "Write an article about trends",
+    "should_trigger": false
+  },
+  {
+    "query": "Research the history of SEO",
+    "should_trigger": false
+  },
+  {
+    "query": "Show visibility overview",
+    "should_trigger": false
+  },
+  {
+    "query": "Install Google Search Console tag",
+    "should_trigger": false
+  },
+  {
+    "query": "Make a share link for the report",
+    "should_trigger": false
+  },
+  {
+    "query": "Who cites our competitors?",
+    "should_trigger": false
+  }
+]

@@ -1,0 +1,13 @@
+{
+  "name": "notou-ai",
+  "owner": {
+    "name": "Notou AI",
+    "url": "https://notou.ai"
+  },
+  "plugins": [
+    {
+      "name": "notou",
+      "source": "./"
+    }
+  ]
+}

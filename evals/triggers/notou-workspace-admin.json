@@ -1,0 +1,74 @@
+[
+  {
+    "query": "Make a Notou AI API key for my agent with read scopes",
+    "should_trigger": true
+  },
+  {
+    "query": "What did agents do in our workspace this week?",
+    "should_trigger": true
+  },
+  {
+    "query": "Approve the prompt an agent proposed",
+    "should_trigger": true
+  },
+  {
+    "query": "Invite ana@example.com to the workspace as marketer",
+    "should_trigger": true
+  },
+  {
+    "query": "Revoke the API key named 'old-bot'",
+    "should_trigger": true
+  },
+  {
+    "query": "List connected apps in Notou AI",
+    "should_trigger": true
+  },
+  {
+    "query": "Change Jo's role to admin",
+    "should_trigger": true
+  },
+  {
+    "query": "Rename the workspace",
+    "should_trigger": true
+  },
+  {
+    "query": "Add an agency client for client.com",
+    "should_trigger": true
+  },
+  {
+    "query": "Choose the GA4 property for the brand",
+    "should_trigger": true
+  },
+  {
+    "query": "Rotate the website ingest key",
+    "should_trigger": false
+  },
+  {
+    "query": "Create an OpenAI API key",
+    "should_trigger": false
+  },
+  {
+    "query": "Remove Jo from the workspace in GitHub",
+    "should_trigger": false
+  },
+  {
+    "query": "Add a brand for example.com",
+    "should_trigger": false
+  },
+  {
+    "query": "Upgrade our plan",
+    "should_trigger": false
+  },
+  {
+    "query": "Set up SSO for Google Workspace",
+    "should_trigger": false
+  },
+  {
+    "query": "Track a prompt",
+    "should_trigger": false
+  },
+  {
+    "query": "Write code that uses the API key",
+    "should_trigger": false
+  }
+]

@@ -1,0 +1,21 @@
+{
+  "name": "notou-ai",
+  "owner": {
+    "name": "Notou AI",
+    "url": "https://notou.ai"
+  },
+  "metadata": {
+    "description": "Notou AI skills for AI visibility, analytics and Content Agent.",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "notou",
+      "source": "./",
+      "description": "Measure and improve how AI answers mention and cite your brand, with Notou AI. A person approves what gets published.",
+      "version": "1.0.0",
+      "category": "productivity",
+      "tags": ["ai-visibility", "geo", "analytics", "seo", "content"]
+    }
+  ]
+}

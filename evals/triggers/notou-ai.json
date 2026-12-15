@@ -1,0 +1,74 @@
+[
+  {
+    "query": "Connect Claude to my Notou AI workspace",
+    "should_trigger": true
+  },
+  {
+    "query": "What can you do with my Notou AI account?",
+    "should_trigger": true
+  },
+  {
+    "query": "Which Notou AI MCP toolsets should I enable?",
+    "should_trigger": true
+  },
+  {
+    "query": "I got insufficient_scope from Notou AI, what does that mean?",
+    "should_trigger": true
+  },
+  {
+    "query": "How do I log in to the notou CLI with an API key?",
+    "should_trigger": true
+  },
+  {
+    "query": "Find the Notou AI operation that lists my brands",
+    "should_trigger": true
+  },
+  {
+    "query": "What does a Notou AI call cost in credits?",
+    "should_trigger": true
+  },
+  {
+    "query": "Is there a Notou AI API endpoint to search my workspace?",
+    "should_trigger": true
+  },
+  {
+    "query": "Show me the feed of what changed in Notou AI",
+    "should_trigger": true
+  },
+  {
+    "query": "Set up the Notou AI MCP server in Cursor",
+    "should_trigger": true
+  },
+  {
+    "query": "Connect Claude to my Google Drive",
+    "should_trigger": false
+  },
+  {
+    "query": "What is generative engine optimization?",
+    "should_trigger": false
+  },
+  {
+    "query": "Write a blog post about our product launch",
+    "should_trigger": false
+  },
+  {
+    "query": "Set up an MCP server for Linear",
+    "should_trigger": false
+  },
+  {
+    "query": "How do I create a Stripe API key?",
+    "should_trigger": false
+  },
+  {
+    "query": "Explain what an LLM is",
+    "should_trigger": false
+  },
+  {
+    "query": "Summarize this PDF for me",
+    "should_trigger": false
+  },
+  {
+    "query": "Configure ESLint for my project",
+    "should_trigger": false
+  }
+]

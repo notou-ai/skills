@@ -1,0 +1,74 @@
+[
+  {
+    "query": "Add 'Acme Cloud' as another name for our brand",
+    "should_trigger": true
+  },
+  {
+    "query": "Add our LinkedIn page as an owned source",
+    "should_trigger": true
+  },
+  {
+    "query": "Update the brand context Content Agent writes from",
+    "should_trigger": true
+  },
+  {
+    "query": "Change how Notou AI describes our brand",
+    "should_trigger": true
+  },
+  {
+    "query": "Run the brand profile review",
+    "should_trigger": true
+  },
+  {
+    "query": "Set our brand time zone to America/Sao_Paulo",
+    "should_trigger": true
+  },
+  {
+    "query": "Add a new brand for example.com",
+    "should_trigger": true
+  },
+  {
+    "query": "Remove the generic word 'software' from our brand terms",
+    "should_trigger": true
+  },
+  {
+    "query": "Attach our domain to the brand without a website",
+    "should_trigger": true
+  },
+  {
+    "query": "Finish setting up the new brand",
+    "should_trigger": true
+  },
+  {
+    "query": "Design a new logo",
+    "should_trigger": false
+  },
+  {
+    "query": "Write our brand guidelines document",
+    "should_trigger": false
+  },
+  {
+    "query": "Add a competitor to track",
+    "should_trigger": false
+  },
+  {
+    "query": "Invite a teammate",
+    "should_trigger": false
+  },
+  {
+    "query": "Make an API key for an agent",
+    "should_trigger": false
+  },
+  {
+    "query": "Track a prompt",
+    "should_trigger": false
+  },
+  {
+    "query": "Change our Stripe plan",
+    "should_trigger": false
+  },
+  {
+    "query": "Update our LinkedIn bio",
+    "should_trigger": false
+  }
+]

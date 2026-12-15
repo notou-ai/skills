@@ -1,0 +1,74 @@
+[
+  {
+    "query": "Which sites does ChatGPT cite for our prompts?",
+    "should_trigger": true
+  },
+  {
+    "query": "Where should we get mentioned to show up in AI answers?",
+    "should_trigger": true
+  },
+  {
+    "query": "Plan PR outreach for AI visibility",
+    "should_trigger": true
+  },
+  {
+    "query": "Show the Notou AI outreach list",
+    "should_trigger": true
+  },
+  {
+    "query": "Mark techradar.com as contacted",
+    "should_trigger": true
+  },
+  {
+    "query": "Assign the source g2.com to Maria",
+    "should_trigger": true
+  },
+  {
+    "query": "Which review sites cite our competitors but not us?",
+    "should_trigger": true
+  },
+  {
+    "query": "Refresh the source types and authority",
+    "should_trigger": true
+  },
+  {
+    "query": "Show backlinks to our domain from cited sites",
+    "should_trigger": true
+  },
+  {
+    "query": "Which source types do AI answers cite most?",
+    "should_trigger": true
+  },
+  {
+    "query": "Write a cold email for my sales campaign",
+    "should_trigger": false
+  },
+  {
+    "query": "Which of our pages are cited?",
+    "should_trigger": false
+  },
+  {
+    "query": "Track a new prompt",
+    "should_trigger": false
+  },
+  {
+    "query": "Find keyword ideas",
+    "should_trigger": false
+  },
+  {
+    "query": "Make a report",
+    "should_trigger": false
+  },
+  {
+    "query": "Show our AI crawler traffic",
+    "should_trigger": false
+  },
+  {
+    "query": "Write an article for the gap",
+    "should_trigger": false
+  },
+  {
+    "query": "Check our Google position",
+    "should_trigger": false
+  }
+]

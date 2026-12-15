@@ -1,0 +1,74 @@
+[
+  {
+    "query": "What should I do next to improve AI visibility?",
+    "should_trigger": true
+  },
+  {
+    "query": "Show my Notou AI actions to do",
+    "should_trigger": true
+  },
+  {
+    "query": "Assign this action to Jo and set it due Friday",
+    "should_trigger": true
+  },
+  {
+    "query": "Mark the action about the pricing page done",
+    "should_trigger": true
+  },
+  {
+    "query": "Dismiss this action, it does not apply",
+    "should_trigger": true
+  },
+  {
+    "query": "Restore the action I dismissed",
+    "should_trigger": true
+  },
+  {
+    "query": "Refresh the Notou AI actions list",
+    "should_trigger": true
+  },
+  {
+    "query": "Start content from this action",
+    "should_trigger": true
+  },
+  {
+    "query": "Which actions are assigned to me?",
+    "should_trigger": true
+  },
+  {
+    "query": "Create an action from this Google tracked search",
+    "should_trigger": true
+  },
+  {
+    "query": "Create a Jira ticket",
+    "should_trigger": false
+  },
+  {
+    "query": "Write the article for this opportunity",
+    "should_trigger": false
+  },
+  {
+    "query": "What is our share of voice?",
+    "should_trigger": false
+  },
+  {
+    "query": "Add a tracked prompt",
+    "should_trigger": false
+  },
+  {
+    "query": "Run a site audit",
+    "should_trigger": false
+  },
+  {
+    "query": "Plan my sprint in Linear",
+    "should_trigger": false
+  },
+  {
+    "query": "Show my calendar actions",
+    "should_trigger": false
+  },
+  {
+    "query": "Which sites cite us?",
+    "should_trigger": false
+  }
+]

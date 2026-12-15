@@ -1,0 +1,13 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "mcp": {
+    "notou": {
+      "type": "remote",
+      "url": "https://notou.ai/v1/mcp/<workspace-slug>",
+      "oauth": false,
+      "headers": {
+        "Authorization": "Bearer {env:NOTOU_API_KEY}"
+      }
+    }
+  }
+}

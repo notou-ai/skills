@@ -1,0 +1,53 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
+  "name": "notou",
+  "displayName": "Notou AI",
+  "version": "1.0.0",
+  "description": "Measure and improve how AI answers mention and cite your brand, with Notou AI: visibility reports, prompt tracking, site and AI crawler analytics, research, sources, actions, reports and Content Agent. A person approves what gets published.",
+  "author": {
+    "name": "Notou AI",
+    "url": "https://notou.ai"
+  },
+  "homepage": "https://notou.ai/docs/get-started/ai-agents",
+  "repository": "https://github.com/notou-ai/skills",
+  "privacyPolicyUrl": "https://notou.ai/privacy",
+  "license": "Apache-2.0",
+  "keywords": [
+    "notou",
+    "ai-visibility",
+    "geo",
+    "llm-visibility",
+    "ai-crawlers",
+    "analytics",
+    "content",
+    "mcp"
+  ],
+  "skills": "./skills/",
+  "userConfig": {
+    "workspace": {
+      "type": "string",
+      "title": "Workspace slug",
+      "description": "The last part of your MCP URL in Notou AI, Settings › Agents & MCP (https://notou.ai/v1/mcp/<workspace-slug>).",
+      "required": true
+    },
+    "api_key": {
+      "type": "string",
+      "title": "Private API key",
+      "description": "A private API key (vnt_sk_…) from Settings › API keys. Its scopes decide which tools you see. Stored in Claude Code's credential store.",
+      "sensitive": true,
+      "required": true
+    },
+    "toolsets": {
+      "type": "string",
+      "title": "Extra toolsets",
+      "description": "Optional. Areas whose tools to add to the default list, comma-separated (actions, analytics, api_keys, billing, brands, content, reports, research, visibility, workspace), or all. Every operation is reachable through list_operations and call_operation either way.",
+      "default": ""
+    },
+    "base_url": {
+      "type": "string",
+      "title": "Notou AI origin",
+      "description": "Leave the default unless Notou AI support gave you another origin.",
+      "default": "https://notou.ai"
+    }
+  }
+}

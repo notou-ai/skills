@@ -1,0 +1,74 @@
+[
+  {
+    "query": "Track the prompt 'best CRM for startups' in Notou AI",
+    "should_trigger": true
+  },
+  {
+    "query": "Add these ten questions as tracked prompts",
+    "should_trigger": true
+  },
+  {
+    "query": "Organize my tracked prompts into topics",
+    "should_trigger": true
+  },
+  {
+    "query": "Add HubSpot as a competitor to track",
+    "should_trigger": true
+  },
+  {
+    "query": "Run this tracked prompt now on all engines",
+    "should_trigger": true
+  },
+  {
+    "query": "Which engines and markets are my prompts tracked in?",
+    "should_trigger": true
+  },
+  {
+    "query": "Remove the prompt about pricing from tracking",
+    "should_trigger": true
+  },
+  {
+    "query": "Suggest prompt candidates to track for my brand",
+    "should_trigger": true
+  },
+  {
+    "query": "Turn on monitoring for the topic 'integrations'",
+    "should_trigger": true
+  },
+  {
+    "query": "Pause tracking in the German market",
+    "should_trigger": true
+  },
+  {
+    "query": "How visible are we in AI answers?",
+    "should_trigger": false
+  },
+  {
+    "query": "Ask ChatGPT once how it answers this question, without tracking it",
+    "should_trigger": false
+  },
+  {
+    "query": "Write a prompt for an image generator",
+    "should_trigger": false
+  },
+  {
+    "query": "Improve my system prompt for a chatbot",
+    "should_trigger": false
+  },
+  {
+    "query": "Which sites cite our competitors?",
+    "should_trigger": false
+  },
+  {
+    "query": "Show me AI crawler traffic",
+    "should_trigger": false
+  },
+  {
+    "query": "Draft an article about our integrations",
+    "should_trigger": false
+  },
+  {
+    "query": "Track a Google search for our keyword",
+    "should_trigger": false
+  }
+]

@@ -1,0 +1,14 @@
+{
+  "name": "notou",
+  "displayName": "Notou AI",
+  "description": "Measure and improve how AI answers mention and cite your brand, with Notou AI: visibility reports, prompt tracking, site and AI crawler analytics, research, sources, actions, reports and Content Agent. A person approves what gets published.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Notou AI",
+    "url": "https://notou.ai"
+  },
+  "homepage": "https://notou.ai/docs/get-started/ai-agents",
+  "repository": "https://github.com/notou-ai/skills",
+  "license": "Apache-2.0",
+  "keywords": ["notou", "ai-visibility", "geo", "analytics", "seo", "content"]
+}

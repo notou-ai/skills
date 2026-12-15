@@ -1,0 +1,74 @@
+[
+  {
+    "query": "Write a Node script that pulls our Notou AI visibility every night",
+    "should_trigger": true
+  },
+  {
+    "query": "Use @notou.ai/sdk/api to list our tracked prompts",
+    "should_trigger": true
+  },
+  {
+    "query": "Handle NotouApiError in my integration",
+    "should_trigger": true
+  },
+  {
+    "query": "Paginate all cited domains with the Notou AI client",
+    "should_trigger": true
+  },
+  {
+    "query": "Build a server job that starts a Content Agent draft and waits",
+    "should_trigger": true
+  },
+  {
+    "query": "Call the Notou AI API from my Express backend",
+    "should_trigger": true
+  },
+  {
+    "query": "Send idempotency keys from my Notou AI cron job",
+    "should_trigger": true
+  },
+  {
+    "query": "Export Notou AI analytics pages to BigQuery with a script",
+    "should_trigger": true
+  },
+  {
+    "query": "What does the Notou AI client do on 429?",
+    "should_trigger": true
+  },
+  {
+    "query": "Type the input of listPrompts in TypeScript",
+    "should_trigger": true
+  },
+  {
+    "query": "Add the Notou AI tracking script to my site",
+    "should_trigger": false
+  },
+  {
+    "query": "Write a Python script for the Stripe API",
+    "should_trigger": false
+  },
+  {
+    "query": "How visible are we in AI answers?",
+    "should_trigger": false
+  },
+  {
+    "query": "Connect the MCP server",
+    "should_trigger": false
+  },
+  {
+    "query": "Make a report PDF",
+    "should_trigger": false
+  },
+  {
+    "query": "Install @notou.ai/sdk/browser for pageviews",
+    "should_trigger": false
+  },
+  {
+    "query": "Call the OpenAI API from Node",
+    "should_trigger": false
+  },
+  {
+    "query": "Make an API key for my agent",
+    "should_trigger": false
+  }
+]

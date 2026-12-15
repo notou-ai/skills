@@ -1,0 +1,36 @@
+{
+  "$schema": "https://skills.sh/schemas/skills.sh.schema.json",
+  "notGrouped": "bottom",
+  "groupings": [
+    {
+      "title": "Start here",
+      "description": "Connect an agent to Notou AI, install tracking and write code against the API.",
+      "skills": ["notou-ai", "notou-install-tracking", "notou-api-client"]
+    },
+    {
+      "title": "Visibility",
+      "description": "How AI answers mention and cite the brand, the prompts behind them and the sources they cite.",
+      "skills": [
+        "notou-visibility-report",
+        "notou-prompt-tracking",
+        "notou-source-outreach",
+        "notou-research"
+      ]
+    },
+    {
+      "title": "Analytics",
+      "description": "Human traffic, AI referrals and AI crawlers side by side, and reports to share.",
+      "skills": ["notou-site-analytics", "notou-reports"]
+    },
+    {
+      "title": "Content Agent",
+      "description": "From an observed gap to a reviewed article that a person approves.",
+      "skills": ["notou-actions", "notou-content-agent"]
+    },
+    {
+      "title": "Workspace",
+      "description": "The brand profile, keys, members and agent activity.",
+      "skills": ["notou-brand-profile", "notou-workspace-admin"]
+    }
+  ]
+}
