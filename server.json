@@ -1,0 +1,32 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "ai.notou/notou",
+  "title": "Notou AI",
+  "description": "AI visibility analytics: how AI answers mention and cite your brand, AI crawlers and traffic.",
+  "version": "1.0.0",
+  "websiteUrl": "https://notou.ai/mcp",
+  "repository": {
+    "url": "https://github.com/notou-ai/skills",
+    "source": "github"
+  },
+  "icons": [
+    {
+      "src": "https://notou.ai/web-app-icon-512x512.png",
+      "mimeType": "image/png",
+      "sizes": ["512x512"]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://notou.ai/v1/mcp/{workspace_slug}",
+      "variables": {
+        "workspace_slug": {
+          "description": "Your workspace slug: the last part of the MCP URL in Notou AI, Settings › Agents & MCP.",
+          "isRequired": true,
+          "placeholder": "acme"
+        }
+      }
+    }
+  ]
+}

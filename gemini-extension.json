@@ -1,0 +1,18 @@
+{
+  "name": "notou",
+  "version": "1.0.0",
+  "description": "Measure and improve how AI answers mention and cite your brand, with Notou AI: the MCP server and 13 skills. A person approves what gets published.",
+  "settings": [
+    {
+      "name": "Workspace slug",
+      "description": "The last part of your MCP URL in Notou AI, Settings › Agents & MCP (https://notou.ai/v1/mcp/<workspace-slug>).",
+      "envVar": "NOTOU_WORKSPACE",
+      "sensitive": false
+    }
+  ],
+  "mcpServers": {
+    "notou": {
+      "httpUrl": "https://notou.ai/v1/mcp/${NOTOU_WORKSPACE}"
+    }
+  }
+}

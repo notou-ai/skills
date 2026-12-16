@@ -1,0 +1,7 @@
+{
+  "context_servers": {
+    "notou": {
+      "url": "https://notou.ai/v1/mcp/<workspace-slug>"
+    }
+  }
+}

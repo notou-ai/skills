@@ -48,10 +48,10 @@ Pick one route for each agent: the skills alone, or the plugin (skills and MCP s
 | OpenAI Codex                               | `npx skills add notou-ai/skills -a codex`                                                                                             | `codex plugin marketplace add notou-ai/skills`, then `/plugins` in Codex                                                                                  |
 | Cursor                                     | `npx skills add notou-ai/skills -a cursor`                                                                                            | Customize › From GitHub Repository, with this repository's URL                                                                                            |
 | Antigravity CLI                            | `npx skills add notou-ai/skills -a antigravity-cli`                                                                                   | `agy plugin install https://github.com/notou-ai/skills`                                                                                                   |
-| Gemini CLI                                 | `gemini skills install https://github.com/notou-ai/skills.git --path skills`                                                          | —                                                                                                                                                         |
+| Gemini CLI                                 | `gemini skills install https://github.com/notou-ai/skills.git --path skills`                                                          | `gemini extensions install https://github.com/notou-ai/skills` (asks for the workspace slug)                                                              |
 | GitHub Copilot CLI                         | `gh skill install notou-ai/skills notou-ai`                                                                                           | `copilot plugin marketplace add notou-ai/skills`, then `copilot plugin install notou@notou-ai`                                                            |
 
-The Claude Code plugin asks for the workspace slug and the API key when you enable it, and adds the MCP server for you. The other plugins carry the skills only: add the MCP server as below.
+The Claude Code plugin asks for the workspace slug and the API key when you enable it, and adds the MCP server for you. The Gemini CLI extension asks for the workspace slug and signs in with OAuth (`/mcp auth notou`). The other plugins carry the skills only: add the MCP server as below.
 
 ## The MCP server
 
@@ -59,18 +59,30 @@ The Claude Code plugin asks for the workspace slug and the API key when you enab
 https://notou.ai/v1/mcp/<workspace-slug>
 ```
 
-| Client                                   | How                                                                                                                              |
-| ---------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------- |
-| Claude Code                              | `claude mcp add --transport http notou https://notou.ai/v1/mcp/<workspace-slug> --header "Authorization: Bearer $NOTOU_API_KEY"` |
-| Claude.ai and Claude Desktop             | Settings › Connectors › Add custom connector, with the URL. You sign in to Notou AI; no key is needed                            |
-| Codex                                    | [`clients/codex.config.toml`](clients/codex.config.toml) in `~/.codex/config.toml`                                               |
-| Cursor                                   | [`clients/cursor.mcp.json`](clients/cursor.mcp.json) as `.cursor/mcp.json` or `~/.cursor/mcp.json`                               |
-| VS Code and GitHub Copilot               | [`clients/mcp.json`](clients/mcp.json) as `.mcp.json`                                                                            |
-| Gemini CLI                               | [`clients/gemini.settings.json`](clients/gemini.settings.json) in `~/.gemini/settings.json`                                      |
-| OpenCode                                 | [`clients/opencode.json`](clients/opencode.json) in `opencode.json`                                                              |
-| A client with local (stdio) servers only | `npx -y @notou.ai/cli mcp` after `notou login`; `notou mcp --check --json` prints a ready config                                 |
+| Client                                   | How                                                                                                                                                                      |
+| ---------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| Claude Code                              | `claude mcp add --transport http notou https://notou.ai/v1/mcp/<workspace-slug> --header "Authorization: Bearer $NOTOU_API_KEY"`                                         |
+| Claude.ai and Claude Desktop             | Settings › Connectors › Add custom connector, with the URL. You sign in to Notou AI; no key is needed                                                                    |
+| Codex                                    | [`clients/codex.config.toml`](clients/codex.config.toml) in `~/.codex/config.toml`                                                                                       |
+| Cursor                                   | [`clients/cursor.mcp.json`](clients/cursor.mcp.json) as `.cursor/mcp.json` or `~/.cursor/mcp.json`                                                                       |
+| VS Code and GitHub Copilot               | [`clients/mcp.json`](clients/mcp.json) as `.mcp.json`                                                                                                                    |
+| Gemini CLI                               | The extension above, or [`clients/gemini.settings.json`](clients/gemini.settings.json) in `~/.gemini/settings.json`                                                      |
+| OpenCode                                 | [`clients/opencode.json`](clients/opencode.json) in `opencode.json`                                                                                                      |
+| Antigravity                              | [`clients/antigravity.mcp_config.json`](clients/antigravity.mcp_config.json) in `~/.gemini/config/mcp_config.json`                                                       |
+| GitHub Copilot cloud agent               | [`clients/copilot-cloud-agent.json`](clients/copilot-cloud-agent.json) in the repository's Settings › Copilot › MCP servers, with the secret `COPILOT_MCP_NOTOU_API_KEY` |
+| Windsurf                                 | [`clients/windsurf.mcp_config.json`](clients/windsurf.mcp_config.json) in `mcp_config.json`                                                                              |
+| Zed                                      | [`clients/zed.settings.json`](clients/zed.settings.json) in Zed's `settings.json`                                                                                        |
+| JetBrains AI Assistant and Junie         | [`clients/jetbrains.mcp.json`](clients/jetbrains.mcp.json): AI Assistant › MCP › Add › As JSON, or `.junie/mcp/mcp.json` without `headers`                               |
+| Cline                                    | [`clients/cline.mcp_settings.json`](clients/cline.mcp_settings.json) in `cline_mcp_settings.json`                                                                        |
+| Kiro                                     | [`clients/kiro.mcp.json`](clients/kiro.mcp.json) as `.kiro/settings/mcp.json` or `~/.kiro/settings/mcp.json`                                                             |
+| Continue                                 | [`clients/continue.notou.yaml`](clients/continue.notou.yaml) as `.continue/mcpServers/notou.yaml`                                                                        |
+| Amp                                      | [`clients/amp.settings.json`](clients/amp.settings.json) in Amp's `settings.json`                                                                                        |
+| Goose                                    | [`clients/goose.config.yaml`](clients/goose.config.yaml) in `~/.config/goose/config.yaml`                                                                                |
+| Warp                                     | [`clients/warp.mcp.json`](clients/warp.mcp.json) in Warp Drive › MCP Servers › Add                                                                                       |
+| LM Studio                                | [`clients/lmstudio.mcp.json`](clients/lmstudio.mcp.json) in `~/.lmstudio/mcp.json`                                                                                       |
+| A client with local (stdio) servers only | `npx -y @notou.ai/cli mcp` after `notou login`; `notou mcp --check --json` prints a ready config                                                                         |
 
-A connection that signs in with OAuth reads only. To write (add prompts, start Content Agent work), use an API key with write scopes. More: [Connect the MCP server](https://notou.ai/docs/agents/mcp).
+A connection that signs in with OAuth reads only. To write (add prompts, start Content Agent work), use an API key with write scopes. More: [Connect the MCP server](https://notou.ai/docs/agents/mcp), and [More MCP clients](https://notou.ai/docs/agents/mcp-clients) for Copilot Studio, Perplexity, Le Chat, Raycast, the Gemini app and one-click links.
 
 ## The CLI
 
@@ -102,6 +114,8 @@ pnpm exec tsx packages/skills/scripts/validate.mts
 The validator builds the operation registry with the code that serves `/openapi.json`, the MCP server and the CLI. It fails when a skill names an operation, tool, toolset, command or flag that does not exist, when a cost class or a person-only step is wrong, when a safety rule is missing, and when a manifest or an eval file is not valid. Add `--live <origin>` with `NOTOU_API_KEY` and `NOTOU_WORKSPACE` to check against a running server too.
 
 Evals for each skill are in `evals/`: trigger sets (`evals/triggers/<skill>.json`) and behavior cases for `claude plugin eval`. See [`evals/README.md`](evals/README.md).
+
+`server.json` is the entry for the official MCP Registry (`ai.notou/notou`); `docs/agents/registry-listings.md` in the monorepo has the steps to publish it.
 
 `packages/skills/scripts/sync-public.mts` copies this folder to a clone of the public repository. It never commits or pushes.
 

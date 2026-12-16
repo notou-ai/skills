@@ -1,0 +1,9 @@
+# Save as .continue/mcpServers/notou.yaml in your project. Continue opens
+# Notou AI in your browser to sign in the first time an agent uses the server.
+name: Notou AI
+version: 1.0.0
+schema: v1
+mcpServers:
+  - name: Notou AI
+    type: streamable-http
+    url: https://notou.ai/v1/mcp/<workspace-slug>

@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "notou": {
+      "type": "streamableHttp",
+      "url": "https://notou.ai/v1/mcp/<workspace-slug>",
+      "disabled": false,
+      "autoApprove": []
+    }
+  }
+}

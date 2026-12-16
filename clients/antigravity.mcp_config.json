@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "notou": {
+      "serverUrl": "https://notou.ai/v1/mcp/<workspace-slug>"
+    }
+  }
+}

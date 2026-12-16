@@ -1,0 +1,9 @@
+# Add under "extensions:" in ~/.config/goose/config.yaml. Goose signs in to
+# Notou AI with OAuth the first time it starts the extension.
+extensions:
+  notou:
+    type: streamable_http
+    name: notou
+    enabled: true
+    uri: https://notou.ai/v1/mcp/<workspace-slug>
+    timeout: 300

@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "notou": {
+      "serverUrl": "https://notou.ai/v1/mcp/<workspace-slug>",
+      "headers": {
+        "Authorization": "Bearer ${env:NOTOU_API_KEY}"
+      }
+    }
+  }
+}
